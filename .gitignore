@@ -1,0 +1,22 @@
+# Entorno
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos: los originales se descargan de DEAM; los derivados se regeneran
+data/
+
+# Informe, sustentación, material de estudio y artículos de terceros
+docs/
+references/
+*.docx
+*.pptx
+Microsoft.Office.Interop.*
+
+# Resultados que generan los notebooks; solo se suben las figuras principales
+reports/tables/
+reports/figures/*
+!reports/figures/08_grupos_oyentes.png
+!reports/figures/09_comparacion_grupos.png
