@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mer"
+version = "0.1.0"
+description = "Predicción de valencia y arousal con perfilado de oyentes y recomendación por trayectoria emocional (DEAM)"
+authors = [{ name = "Andrés Mauricio Fernández Daza" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "scipy>=1.13",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "soundfile>=0.13",
+    "joblib>=1.4",
+    "tslearn>=0.6",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab>=4", "ipykernel>=6", "nbformat>=5", "nbconvert>=7"]
+dev = ["pytest>=8", "krippendorff>=0.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
